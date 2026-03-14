@@ -77,7 +77,7 @@ export default function Home() {
   return (
     <div className="max-w-4xl mx-auto">
       <h1 ref={heroRef} className="text-3xl font-bold mb-2">
-        Welcome to Multi-Tool Hub
+        Welcome to Brian's Free Multi-Tool Hub
       </h1>
       <p ref={subtitleRef} className="text-gray-400 mb-8">
         A collection of handy developer & everyday utilities — pick a tool from the sidebar or below.

@@ -18,7 +18,7 @@ export default function Navbar({ onToggleSidebar }) {
         </Link>
       </div>
       <a
-        href="https://github.com"
+        href="https://github.com/brayahn"
         target="_blank"
         rel="noopener noreferrer"
         className="text-sm text-gray-400 hover:text-white transition-colors"
