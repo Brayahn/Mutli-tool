@@ -1,0 +1,17 @@
+{
+  "name": "multi-tool",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server --host\" \"npm run client --host\"",
+    "server": "cd server && npm run dev --host",
+    "client": "cd client && npm run dev --host",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "dependencies": {
+    "multi-tool": "file:"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "multi-tool-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "multi-tool": "file:..",
+    "nanoid": "^5.0.9"
+  }
+}
