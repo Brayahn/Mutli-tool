@@ -10,8 +10,5 @@
   },
   "devDependencies": {
     "concurrently": "^9.1.0"
-  },
-  "dependencies": {
-    "multi-tool": "file:"
   }
 }
